@@ -1,5 +1,13 @@
 # SDK Manual Change Log - Ver 16.5
 
+## Updated December 25, 2026
+
+## December 25, 2026 - Added Pages
+
+- Release Notes
+    - [v16.7](../releasenote/releasenote-16.7.en.md)
+        - Added release notes for v16.7.3
+
 ## Updated November 13, 2026
 
 ## November 13, 2026 - Added Pages
